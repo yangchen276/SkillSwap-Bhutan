@@ -1,0 +1,752 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+
+
+<title>Skill Swap Bhutan</title>
+
+
+
+
+<link rel="stylesheet" href="style.css">
+
+
+
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+
+
+
+<body>
+
+
+
+
+<!-- BACKGROUND ANIMATION -->
+
+
+
+
+<div class="bg-animation">
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+
+
+
+
+<!-- INTRO -->
+
+
+
+
+<div id="intro">
+    <h1>SKILL-SWAP BHUTAN</h1>
+    <p>Learn • Teach • Grow</p>
+</div>
+
+
+
+
+<!-- NAVBAR -->
+
+
+
+
+<nav>
+
+
+
+
+<div class="logo">
+Skill Swap Bhutan
+<span>Students Teaching Students</span>
+</div>
+
+
+
+
+<ul class="nav-links">
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#badges">Badges</a></li>
+<li><a href="#progress">Progress</a></li>
+<li><a href="#tutors">Tutors</a></li>
+</ul>
+
+
+
+
+<div class="nav-buttons">
+<button id="loginBtn">Login</button>
+<button id="darkModeBtn">🌙</button>
+</div>
+
+
+
+
+</nav>
+
+
+
+
+<!-- HERO -->
+
+
+
+
+<header class="hero">
+
+
+
+
+<div class="hero-content fade-in">
+
+
+
+
+<h1 id="typing"></h1>
+
+
+
+
+<p>
+Affordable peer-to-peer learning platform empowering students through practical education and skill-sharing.
+</p>
+
+
+
+
+<button id="startBtn">Explore Skills</button>
+
+
+
+
+</div>
+
+
+
+
+</header>
+
+
+
+
+<!-- ABOUT -->
+
+
+
+
+<section id="about" class="section fade-in">
+
+
+
+
+<h2>About Skill Swap Bhutan</h2>
+
+
+
+
+<div class="card">
+Skill Swap Bhutan is a student-led platform where learners teach learners affordable real-world skills.
+Students can both learn and earn through skill-sharing.
+</div>
+
+
+
+
+</section>
+
+
+
+
+<!-- STATS -->
+
+
+
+
+<section class="section fade-in">
+
+
+
+
+<h2>Platform Impact</h2>
+
+
+
+
+    <div class="stats">
+
+
+<div class="stat-card">
+<h1 class="counter" data-target="248">0</h1>
+<p>Students Using Platform</p>
+</div>
+
+
+<div class="stat-card">
+<h1 class="counter" data-target="87">0</h1>
+<p>Skills Taught</p>
+</div>
+
+
+<div class="stat-card">
+<h1 class="counter" data-target="94">0</h1>
+<p>Satisfied Students (%)</p>
+</div>
+
+
+<div class="stat-card">
+<h1 class="counter" data-target="312">0</h1>
+<p>Learning Sessions Completed</p>
+</div>
+
+
+</div>
+
+
+</div>
+
+
+
+
+</section>
+
+
+
+
+<!-- SKILLS -->
+
+
+
+
+<section id="skills" class="section fade-in">
+
+
+
+
+<h2>Popular Skills</h2>
+
+
+
+
+<div class="search-box">
+
+
+
+
+<input type="text" id="searchInput" placeholder="Search skills...">
+
+
+
+
+<div id="suggestions"></div>
+
+
+
+
+<p id="noResults">No skills found</p>
+
+
+
+
+</div>
+<div class="skills-container">
+
+
+
+
+<div class="skill-card"
+onclick="showSkill('💻 HTML & CSS','Learn responsive web development.')">
+💻 HTML & CSS
+</div>
+
+
+
+
+<div class="skill-card"
+onclick="showSkill('⚡ JavaScript','Create interactive websites and apps.')">
+⚡ JavaScript
+</div>
+
+
+
+
+<div class="skill-card"
+onclick="showSkill('🐍 Python','Learn coding and automation.')">
+🐍 Python
+</div>
+
+
+
+
+<div class="skill-card"
+onclick="showSkill('🎨 Graphic Design','Design posters and branding.')">
+🎨 Graphic Design
+</div>
+
+
+
+
+<div class="skill-card"
+onclick="showSkill('📷 Photography','Master photography and editing.')">
+📷 Photography
+</div>
+
+
+
+
+<div class="skill-card"
+onclick="showSkill('🎬 Videography','Learn filming and video editing.')">
+🎬 Videography
+</div>
+
+
+
+
+<div class="skill-card"
+onclick="showSkill('📈 Digital Marketing','Learn social media marketing.')">
+📈 Digital Marketing
+</div>
+
+
+
+
+<div class="skill-card"
+onclick="showSkill('💰 Finance','Learn budgeting and saving.')">
+💰 Finance
+</div>
+
+
+
+
+<div class="skill-card"
+onclick="showSkill('🗣 Public Speaking','Improve communication skills.')">
+🗣 Public Speaking
+</div>
+
+
+
+
+<div class="skill-card"
+onclick="showSkill('🎵 Music Production','Learn music and sound design.')">
+🎵 Music Production
+</div>
+
+
+
+
+<div class="skill-card"
+onclick="showSkill('🧠 Chess Strategy','Improve critical thinking.')">
+🧠 Chess Strategy
+</div>
+
+
+
+
+<div class="skill-card"
+onclick="showSkill('🎮 Game Development','Learn game creation.')">
+🎮 Game Development
+</div>
+
+
+
+
+<div class="skill-card"
+onclick="showSkill('🤖 AI Basics','Understand AI fundamentals.')">
+🤖 AI Basics
+</div>
+
+
+
+
+<div class="skill-card"
+onclick="showSkill('📱 App Development','Create mobile applications.')">
+📱 App Development
+</div>
+
+
+
+
+<div class="skill-card"
+onclick="showSkill('✍ Creative Writing','Improve storytelling.')">
+✍ Creative Writing
+</div>
+
+
+
+
+<div class="skill-card"
+onclick="showSkill('🧮 Mathematics','Learn advanced math skills.')">
+🧮 Mathematics
+</div>
+
+
+
+
+<div class="skill-card"
+onclick="showSkill('🌐 Networking','Understand internet systems.')">
+🌐 Networking
+</div>
+
+
+
+
+<div class="skill-card"
+onclick="showSkill('🎤 Content Creation','Learn YouTube and TikTok skills.')">
+🎤 Content Creation
+</div>
+
+
+
+
+<div class="skill-card"
+onclick="showSkill('🏀 Basketball Coaching','Improve basketball techniques.')">
+🏀 Basketball Coaching
+</div>
+
+
+
+
+<div class="skill-card"
+onclick="showSkill('🏋 Fitness Training','Learn healthy workout plans.')">
+🏋 Fitness Training
+</div>
+
+
+
+
+<div class="skill-card"
+onclick="showSkill('🍳 Cooking Skills','Learn practical cooking skills.')">
+🍳 Cooking Skills
+</div>
+
+
+
+
+<div class="skill-card"
+onclick="showSkill('🪡 Fashion Design','Learn clothing design.')">
+🪡 Fashion Design
+</div>
+
+
+
+
+<div class="skill-card"
+onclick="showSkill('🖌 UI/UX Design','Learn interface design.')">
+🖌 UI/UX Design
+</div>
+
+
+
+
+<div class="skill-card"
+onclick="showSkill('🧑‍💼 Entrepreneurship','Learn business management.')">
+🧑‍💼 Entrepreneurship
+</div>
+
+
+
+
+</div>
+
+
+
+
+</section>
+
+
+
+
+<!-- BADGES -->
+
+
+
+
+<section id="badges" class="section fade-in">
+
+
+
+
+<h2>Achievement Badges</h2>
+
+
+
+
+<div class="badge-container">
+
+
+
+
+<div class="badge-card">
+🏅
+<h3>Beginner</h3>
+<p>Completed 1 Skill</p>
+</div>
+
+
+
+
+<div class="badge-card">
+🥈
+<h3>Skill Master</h3>
+<p>Completed 5 Skills</p>
+</div>
+
+
+
+
+<div class="badge-card">
+🥇
+<h3>Top Mentor</h3>
+<p>Taught 10 Students</p>
+</div>
+
+
+
+
+<div class="badge-card">
+👑
+<h3>Community Leader</h3>
+<p>Highest Rated Teacher</p>
+</div>
+
+
+
+
+</div>
+
+
+
+
+</section>
+
+
+
+
+<!-- PROGRESS -->
+
+
+
+
+<section id="progress" class="section fade-in">
+
+
+
+
+<h2>Learning Progress</h2>
+
+
+
+
+<div class="progress-card">
+
+
+
+
+<h3>Web Development Course</h3>
+
+
+
+
+<div class="progress-bar">
+<div class="progress-fill" id="progressFill"></div>
+</div>
+
+
+
+
+<p id="progressText">0% Completed</p>
+
+
+
+
+<button id="progressBtn">Complete Lesson</button>
+
+
+
+
+</div>
+
+
+
+
+</section>
+
+
+
+
+<!-- TUTORS -->
+
+
+
+
+<section id="tutors" class="section fade-in">
+
+
+
+
+<h2>Top Tutors</h2>
+
+
+
+
+<div class="tutor-container">
+
+
+
+
+<div class="tutor-card">
+<h3>Sherub</h3>
+<p>Basketball Coaching</p>
+<button onclick="bookTutor('Sherub')">Book</button>
+</div>
+
+
+
+
+<div class="tutor-card">
+<h3>Kezang</h3>
+<p>Entrepreneurship</p>
+<button onclick="bookTutor('Kezang')">Book</button>
+</div>
+
+
+
+
+<div class="tutor-card">
+<h3>Bumdhen</h3>
+<p>Web Development</p>
+<button onclick="bookTutor('Bumdhen')">Book</button>
+</div>
+
+
+
+
+<div class="tutor-card">
+<h3>Yewang</h3>
+<p>Art & Design</p>
+<button onclick="bookTutor('Yewang')">Book</button>
+</div>
+
+
+
+
+</div>
+
+
+
+
+</section>
+
+
+
+
+<!-- TESTIMONIALS -->
+
+
+
+
+<section class="section fade-in">
+
+
+
+
+<h2>Student Testimonials</h2>
+
+
+
+
+<div class="testimonials">
+
+
+
+
+<div class="testimonial">
+“I learned coding affordably!” — Sonam
+</div>
+
+
+
+
+<div class="testimonial">
+“Now I earn by teaching design!” — Pelkee
+</div>
+
+
+
+
+<div class="testimonial">
+“Best student learning platform!” — Karma
+</div>
+
+
+
+
+</div>
+
+
+
+
+</section>
+
+<!-- POPUPS -->
+
+<div id="popup" class="popup">
+<div class="popup-content">
+<span class="close" id="closePopup">&times;</span>
+<h2 id="popupTitle"></h2>
+<p id="popupText"></p>
+</div>
+
+</div>
+<div id="bookingPopup" class="popup">
+<div class="popup-content">
+<span class="close" id="closeBooking">&times;</span>
+<h2>Book Lesson</h2>
+<p id="selectedTutor"></p>
+<input type="text" id="studentName" placeholder="Your Name">
+<input type="date" id="lessonDate">
+<button id="confirmBooking">Confirm Booking</button>
+</div>
+</div>
+</div>
+
+<div id="loginPopup" class="popup">
+<div class="popup-content login-box">
+<span class="close" id="closeLogin">&times;</span>
+<h2>Login to Skill Swap</h2>
+<input type="text" id="loginName" placeholder="Username">
+<input type="password" id="loginPass" placeholder="Password">
+<button id="loginSubmit">Login</button>
+<p class="login-note">Demo login (no real account needed)</p>
+</div>
+
+</div>
+
+</div>
+
+<!-- TOAST -->
+
+<div id="toast"></div>
+
+<footer>
+Skill Swap Bhutan © 2026
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
